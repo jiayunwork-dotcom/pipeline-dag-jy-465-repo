@@ -1,0 +1,7 @@
+# CI pipeline example
+job compile
+job lint needs compile
+job test needs compile
+job build needs lint test
+job package needs build
+job deploy needs package
